@@ -39,3 +39,11 @@ The set of genomes included in the analysis is specified in [01_genome_assemblie
 
 ## Execute PhaME results
 The results of the PhaME pipeline can be found in [03_workdir/results](03_workdir/results). This includes log files [03_workdir/results/xcc_fastree.error](03_workdir/results/xcc_fastree.error) and [03_workdir/results/xcc_fastree.log](03_workdir/results/xcc_fastree.log). Most importantly, it includes the final Newick tree file [03_workdir/results/trees/xcc_fastree_all.fasttree](03_workdir/results/trees/xcc_fastree_all.fasttree).
+
+## Related research
+
+- [Serbian X. campestris genome resource](https://github.com/davidjstudholme/xanthomonas-campestris-serbia): separate published comparative genomics study.
+- [Historical Xcc Unicycler assemblies](https://github.com/davidjstudholme/xcc-unicycler-assemblies): complementary assembly records.
+- [Central assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes): provenance and accession reconciliation.
+
+Do not infer sequence equivalence or identical analysis cohorts from shared isolate identifiers.
